@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+  <changeSet id="edit-relationship-2" author="jhipster">
+    <addColumn tableName="store_order">
+      <column name="customer_id" type="uuid">
+        <constraints nullable="true" />
+      </column>
+    </addColumn>
+
+    <addForeignKeyConstraint baseColumnNames="customer_id"
+                             baseTableName="store_order"
+                             constraintName="fk_customer_order"
+                             referencedColumnNames="id"
+                             referencedTableName="jhi_user"/>
+
+  </changeSet>
+
+</databaseChangeLog>

@@ -1,0 +1,26 @@
+{
+  "annotations": {
+    "changelogDate": "20250511144809"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "content",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "isActive",
+      "fieldType": "Boolean"
+    }
+  ],
+  "name": "StoreNews",
+  "relationships": [
+    {
+      "otherEntityName": "store",
+      "otherEntityRelationshipName": "news",
+      "relationshipName": "store",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "annotations": {
+    "changelogDate": "20250511153012"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "notificationDetail",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "isSeen",
+      "fieldType": "Boolean"
+    }
+  ],
+  "name": "Notification",
+  "pagination": "infinite-scroll",
+  "relationships": [],
+  "searchEngine": "no"
+}

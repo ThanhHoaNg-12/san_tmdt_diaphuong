@@ -1,0 +1,16 @@
+{
+  "annotations": {
+    "changelogDate": "20250511153011"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "chat",
+      "fieldType": "String"
+    }
+  ],
+  "name": "Chat",
+  "pagination": "infinite-scroll",
+  "relationships": [],
+  "searchEngine": "no"
+}

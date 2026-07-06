@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+  <changeSet id="edit-relationship-2" author="jhipster">
+    <dropColumn tableName="order_detail">
+      <column name="order_number"/>
+    </dropColumn>
+    <dropColumn tableName="order_detail">
+      <column name="delivery_address"/>
+    </dropColumn>
+    <dropColumn tableName="order_detail">
+      <column name="order_status"/>
+    </dropColumn>
+    <dropColumn tableName="order_detail">
+      <column name="is_success"/>
+    </dropColumn>
+
+    <addColumn tableName="order_detail">
+      <column name="quantity" type="uuid">
+        <constraints nullable="true" />
+      </column>
+    </addColumn>
+
+    <addColumn tableName="order_detail">
+      <column name="product_id" type="uuid">
+        <constraints nullable="true" />
+      </column>
+    </addColumn>
+
+    <addForeignKeyConstraint baseColumnNames="product_id"
+                             baseTableName="order_detail"
+                             constraintName="fk_order_detail_product"
+                             referencedColumnNames="id"
+                             referencedTableName="product"/>
+
+  </changeSet>
+
+</databaseChangeLog>

@@ -1,0 +1,31 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "p2porder",
+    "buildTool": "gradle",
+    "cacheProvider": "ehcache",
+    "creationTimestamp": 1746977315331,
+    "databaseType": "sql",
+    "devDatabaseType": "postgresql",
+    "enableGradleEnterprise": false,
+    "enableHibernateCache": true,
+    "enableTranslation": true,
+    "entities": ["Product", "StoreOrder", "OrderDetail", "Store", "StoreNews", "Review", "Chat", "Notification"],
+    "feignClient": null,
+    "gradleEnterpriseHost": null,
+    "jhipsterVersion": "8.10.0",
+    "jwtSecretKey": "MjI4YjFjMTQ1MzNkMTM3MDc1OTI5Y2U0OGRlZWFiMjg3MmE0M2VmYTQ4MWFlMzczMjExNGI1MzliZDI2NDRhZmZjNGRhODFjNzNlMDMzYmQ2NzJlOTljNTdjMjg5MmZjMWEyNjBiMTM1NzAwNmZmZDI1OTc5NDRjMTg4OWU5MzM=",
+    "languages": ["en", "vi"],
+    "lastLiquibaseTimestamp": 1746977412000,
+    "nativeLanguage": "en",
+    "packageName": "com.wlminus.app",
+    "prodDatabaseType": "postgresql",
+    "reactive": false,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "skipClient": true,
+    "syncUserWithIdp": null,
+    "testFrameworks": []
+  }
+}

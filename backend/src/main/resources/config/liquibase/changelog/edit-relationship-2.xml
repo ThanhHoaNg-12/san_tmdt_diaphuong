@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+    <changeSet id="edit-relationship-2" author="jhipster">
+      <addColumn tableName="product">
+        <column name="main_image_id" type="uuid">
+          <constraints nullable="true" />
+        </column>
+
+        <column name="product_image_id_1" type="uuid">
+          <constraints nullable="true" />
+        </column>
+
+        <column name="product_image_id_2" type="uuid">
+          <constraints nullable="true" />
+        </column>
+
+        <column name="product_image_id_3" type="uuid">
+          <constraints nullable="true" />
+        </column>
+      </addColumn>
+
+      <addForeignKeyConstraint baseColumnNames="main_image_id"
+                               baseTableName="product"
+                               constraintName="fk_product_main_image"
+                               referencedColumnNames="id"
+                               referencedTableName="app_file"/>
+      <addForeignKeyConstraint baseColumnNames="product_image_id_1"
+                               baseTableName="product"
+                               constraintName="fk_product_image_1"
+                               referencedColumnNames="id"
+                               referencedTableName="app_file"/>
+      <addForeignKeyConstraint baseColumnNames="product_image_id_2"
+                               baseTableName="product"
+                               constraintName="fk_product_image_2"
+                               referencedColumnNames="id"
+                               referencedTableName="app_file"/>
+      <addForeignKeyConstraint baseColumnNames="product_image_id_3"
+                               baseTableName="product"
+                               constraintName="fk_product_image_3"
+                               referencedColumnNames="id"
+                               referencedTableName="app_file"/>
+
+    </changeSet>
+
+</databaseChangeLog>

@@ -1,0 +1,39 @@
+{
+  "annotations": {
+    "changelogDate": "20250511153007"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "orderNumber",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "totalPrice",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "deliveryAddress",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "orderStatus",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "isSuccess",
+      "fieldType": "Boolean"
+    }
+  ],
+  "name": "OrderDetail",
+  "relationships": [
+    {
+      "otherEntityName": "storeOrder",
+      "otherEntityRelationshipName": "details",
+      "relationshipName": "order",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no"
+}

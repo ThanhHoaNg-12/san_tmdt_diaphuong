@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+  <property name="now" value="current_timestamp" dbms="postgresql"/>
+  <property name="floatType" value="float4" dbms="postgresql"/>
+  <property name="clobType" value="clob" dbms="postgresql"/>
+  <property name="blobType" value="blob" dbms="postgresql"/>
+  <property name="uuidType" value="uuid" dbms="postgresql"/>
+  <property name="datetimeType" value="datetime" dbms="postgresql"/>
+  <property name="timeType" value="time(6)" dbms="postgresql"/>
+
+  <include file="config/liquibase/changelog/00000000000000_initial_schema.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153005_added_entity_Product.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153006_added_entity_StoreOrder.xml"
+           relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153007_added_entity_OrderDetail.xml"
+           relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153008_added_entity_Store.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153009_added_entity_StoreNews.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153010_added_entity_Review.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153011_added_entity_Chat.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153012_added_entity_Notification.xml"
+           relativeToChangelogFile="false"/>
+
+  <include file="config/liquibase/changelog/20250511153005_added_entity_constraints_Product.xml"
+           relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153006_added_entity_constraints_StoreOrder.xml"
+           relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153007_added_entity_constraints_OrderDetail.xml"
+           relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/20250511153009_added_entity_constraints_StoreNews.xml"
+           relativeToChangelogFile="false"/>
+
+  <include file="config/liquibase/changelog/4_app_file.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/edit-relationship.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/edit-relationship-2.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/edit-relationship-3.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/edit-relationship-4.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/edit-relationship-5.xml" relativeToChangelogFile="false"/>
+  <include file="config/liquibase/changelog/edit-relationship-6.xml" relativeToChangelogFile="false"/>
+
+</databaseChangeLog>

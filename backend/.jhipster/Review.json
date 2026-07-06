@@ -1,0 +1,19 @@
+{
+  "annotations": {
+    "changelogDate": "20250511153010"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "role",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "review",
+      "fieldType": "String"
+    }
+  ],
+  "name": "Review",
+  "relationships": [],
+  "searchEngine": "no"
+}

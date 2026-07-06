@@ -1,0 +1,19 @@
+{
+  "generator-jhipster": {
+    "baseName": "p2porder",
+    "clientFramework": "react",
+    "clientTestFrameworks": [],
+    "clientTheme": "none",
+    "creationTimestamp": 1746902007266,
+    "enableTranslation": false,
+    "entities": ["Product", "StoreOrder", "OrderDetail", "Store", "StoreNews", "Review", "Chat", "Notification"],
+    "jhipsterVersion": "8.10.0",
+    "lastLiquibaseTimestamp": 1746974892000,
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "en",
+    "skipServer": true,
+    "testFrameworks": [],
+    "withAdminUi": true
+  }
+}

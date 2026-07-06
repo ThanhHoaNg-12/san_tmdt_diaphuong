@@ -1,0 +1,48 @@
+{
+  "annotations": {
+    "changelogDate": "20250511144808"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "storeName",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "storeAddress",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "storeDesc",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "isActive",
+      "fieldType": "Boolean"
+    }
+  ],
+  "name": "Store",
+  "relationships": [
+    {
+      "otherEntityName": "storeNews",
+      "otherEntityRelationshipName": "store",
+      "relationshipName": "news",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    },
+    {
+      "otherEntityName": "product",
+      "otherEntityRelationshipName": "store",
+      "relationshipName": "products",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    },
+    {
+      "otherEntityName": "storeOrder",
+      "otherEntityRelationshipName": "store",
+      "relationshipName": "orders",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    }
+  ]
+}

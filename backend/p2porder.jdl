@@ -1,0 +1,68 @@
+
+entity Product {
+	productName String
+    productCode String
+    productPrice Long
+    productDesc String
+    isActive Boolean
+}
+
+entity StoreOrder {
+	orderNumber String
+    totalPrice Long
+    deliveryAddress String
+    orderStatus String
+    isSuccess Boolean
+}
+
+entity OrderDetail {
+	orderNumber String
+    totalPrice Long
+    deliveryAddress String
+    orderStatus String
+    isSuccess Boolean
+}
+
+entity Store {
+	storeName String
+    storeAddress String
+    storeDesc String
+    isActive Boolean
+}
+
+entity StoreNews {
+	content String
+    isActive Boolean
+}
+
+entity Review {
+	role String
+    review String
+}
+
+relationship OneToMany {
+	Store{news} to StoreNews{store}
+	Store{products} to Product{store}
+    
+    Store{orders} to StoreOrder{store}
+    
+    StoreOrder{details} to OrderDetail{order}
+}
+
+entity Chat {
+	chat String
+}
+
+entity Notification {
+	notificationDetail String
+    isSeen Boolean
+}
+
+paginate Notification, Chat with infinite-scroll
+paginate Product with pagination
+
+// Use Data Transfer Objects (DTO)
+dto Product with mapstruct
+
+
+
